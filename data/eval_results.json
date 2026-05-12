@@ -1,0 +1,282 @@
+[
+  {
+    "id": "Q01",
+    "tipo": "PDF-only",
+    "pregunta": "Segun la OCDE, cual es la proyeccion de crecimiento del PIB de Chile para 2025 y 2026?",
+    "expected_winner": "RAG",
+    "cifra_clave": "2.3%",
+    "fuente_esperada": "OCDE",
+    "rag": {
+      "answer": "Según la OCDE, la proyección de crecimiento del Producto Interno Bruto (PIB) de Chile es del 2.3% para el año 2025 y del 2.1% para el año 2026 (Fuente: OCDE 2025, página 8).",
+      "latency_ms": 6105,
+      "tokens": 1389,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": true,
+      "longitud_chars": 173
+    },
+    "agent": {
+      "answer": "Según las proyecciones de la OCDE, se espera que el Producto Interno Bruto (PIB) de Chile crezca un 2.3% en 2025 y un 2.1% en 2026. Estas cifras reflejan una recuperación moderada en el crecimiento económico del país en los próximos años. (Fuente: OCDE 2025).",
+      "latency_ms": 5135,
+      "tokens": 2107,
+      "web_used": false,
+      "reasoning_steps": 1,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": true,
+      "longitud_chars": 259
+    }
+  },
+  {
+    "id": "Q02",
+    "tipo": "PDF-only",
+    "pregunta": "Cual es la tasa de politica monetaria (TPM) que menciona el Banco Central en su presentacion?",
+    "expected_winner": "RAG",
+    "cifra_clave": "5%",
+    "fuente_esperada": "Banco Central",
+    "rag": {
+      "answer": "El Banco Central de Chile menciona que la Tasa de Política Monetaria (TPM) ha sido reducida significativamente, acumulando un descenso de 625 puntos base desde el máximo de este ciclo. Actualmente, la TPM se encuentra en un nivel de 5.0% (Banco Central, página 25). Además, se indica que el balance de riesgos para la inflación está sesgado al alza en el corto plazo, lo que sugiere la necesidad de cautela en futuras decisiones sobre la TPM (Banco Central, página 26).",
+      "latency_ms": 3374,
+      "tokens": 1243,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": false,
+      "longitud_chars": 469
+    },
+    "agent": {
+      "answer": "La Tasa de Política Monetaria (TPM) en Chile se proyecta que alcanzará un nivel de aproximadamente 5.0% para el año 2025. Este nivel es parte de un ciclo de relajación monetaria que se ha estado implementando en respuesta a la evolución de la inflación y las condiciones económicas generales. Se espera que la TPM se mantenga en este nivel a medida que se evalúen las condiciones del mercado y la demanda interna (Banco Central de Chile, 2025).",
+      "latency_ms": 5702,
+      "tokens": 4493,
+      "web_used": false,
+      "reasoning_steps": 2,
+      "chunks_used": 6,
+      "fidelidad_fuente": true,
+      "cifra_presente": false,
+      "longitud_chars": 444
+    }
+  },
+  {
+    "id": "Q03",
+    "tipo": "PDF-only",
+    "pregunta": "Cuales son las principales reformas estructurales que recomienda la OCDE para Chile?",
+    "expected_winner": "RAG",
+    "cifra_clave": null,
+    "fuente_esperada": "OCDE",
+    "rag": {
+      "answer": "La OCDE recomienda varias reformas estructurales clave para Chile con el fin de estimular el crecimiento económico y mejorar la productividad. Estas incluyen:\n\n1. **Reducción de Barreras Estructurales**: Es fundamental disminuir las barreras que limitan la inversión y la productividad. Esto implica simplificar el sistema de permisos, que actualmente es complejo y lento, y mejorar las habilidades digitales en la población, especialmente en las pequeñas y medianas empresas (pymes) que utilizan herramientas digitales de manera limitada.\n\n2. **Aumento de la Participación Laboral Femenina**: Impulsar la participación de las mujeres en el mercado laboral es crucial para fortalecer el crecimiento potencial de la economía chilena.\n\n3. **Reforma Fiscal Completa**: Se sugiere implementar una reforma fiscal que considere:\n   - Aumentar los ingresos del impuesto sobre la renta personal.\n   - Reducir la carga tributaria sobre las empresas.\n   - Aumentar los impuestos a la propiedad y a los productos como el tabaco y los impuestos ambientales, aunque estos sean temporales.\n   - Reducir gradualmente las deducciones y exenciones regresivas del impuesto sobre la renta.\n   - Mejorar la eficiencia del gasto y reducir la evasión fiscal.\n\nEstas reformas son esenciales para crear un entorno que favorezca la inversión y el crecimiento sostenible a largo plazo en Chile (Fuente: OCDE 2025, páginas 7 y 9).",
+      "latency_ms": 7688,
+      "tokens": 1394,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 1403
+    },
+    "agent": {
+      "answer": "La OCDE ha recomendado varias reformas estructurales para Chile con el objetivo de potenciar su crecimiento económico a largo plazo. Estas recomendaciones se centran en los siguientes aspectos clave:\n\n1. **Reducción de Barreras Estructurales**: Es fundamental disminuir las barreras que limitan la productividad y la inversión. Esto incluye simplificar el sistema de permisos y mejorar la eficiencia en la burocracia.\n\n2. **Transiciones Verde y Digital**: Se sugiere aprovechar las oportunidades que ofrecen las transiciones hacia una economía más verde y digital. Esto implica fomentar la inversión en energías renovables y en la digitalización de las empresas, especialmente las pequeñas y medianas (pymes).\n\n3. **Participación Laboral Femenina**: Impulsar la participación de las mujeres en el mercado laboral es crucial para aumentar el potencial de crecimiento de la economía chilena. Esto puede incluir políticas que faciliten la conciliación entre trabajo y vida personal.\n\n4. **Reforma Fiscal**: Se propone una reforma fiscal integral que aumente el espacio fiscal. Esto podría incluir aumentar los ingresos del impuesto sobre la renta personal, reducir la carga tributaria sobre las empresas, y aumentar impuestos a la propiedad y ambientales. También se enfatiza la necesidad de reducir la evasión fiscal y mejorar la eficiencia del gasto público.\n\n5. **Mejora de Habilidades Digitales**: Es necesario abordar las bajas habilidades digitales en la población, lo que puede limitar el uso de herramientas digitales en las pymes y afectar su competitividad.\n\nEstas reformas son vistas como esenciales para que Chile pueda converger con los niveles de productividad y estándares de vida de países más avanzados de la OCDE (Fuente: OCDE 2025).",
+      "latency_ms": 9711,
+      "tokens": 4075,
+      "web_used": false,
+      "reasoning_steps": 2,
+      "chunks_used": 8,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 1748
+    }
+  },
+  {
+    "id": "Q04",
+    "tipo": "PDF-only",
+    "pregunta": "Que dice el Banco Central sobre la brecha de genero en el mercado laboral chileno?",
+    "expected_winner": "RAG",
+    "cifra_clave": null,
+    "fuente_esperada": "Banco Central",
+    "rag": {
+      "answer": "El documento del Banco Central de Chile no proporciona información específica sobre la brecha de género en el mercado laboral chileno en el contexto recuperado. Por lo tanto, no puedo ofrecer detalles sobre la posición del Banco Central respecto a este tema. \n\nSin embargo, el documento de la OCDE menciona que las inequidades sociales y económicas entre hombres y mujeres han disminuido, pero persisten importantes brechas en la participación laboral, lo que genera disparidades en ingresos y pensiones. Se destaca que cerrar estas brechas podría incrementar la fuerza laboral y mejorar el crecimiento potencial de la economía chilena (OCDE 2025, página 10). \n\nSi necesitas información más específica del Banco Central, lamentablemente no está disponible en el contexto proporcionado.",
+      "latency_ms": 5781,
+      "tokens": 1307,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 785
+    },
+    "agent": {
+      "answer": "El Banco Central de Chile, en conjunto con los estudios de la OCDE, señala que aunque las inequidades sociales y económicas entre hombres y mujeres han disminuido, persisten importantes brechas en la participación laboral. Estas disparidades afectan no solo los ingresos, sino también las pensiones de las mujeres. Cerrar estas brechas podría incrementar la fuerza laboral y potenciar el crecimiento económico, además de aliviar el impacto del envejecimiento de la población.\n\nSe destaca que las decisiones educativas de las mujeres tienden a llevarlas hacia ocupaciones con menores perspectivas salariales en comparación con los hombres. Por lo tanto, se sugiere que se realicen mayores esfuerzos para erradicar los estereotipos de género en la educación desde una edad temprana y se incentive a más mujeres a seguir carreras en áreas STEM (ciencia, tecnología, ingeniería y matemáticas) para mejorar su participación en el mercado laboral (OCDE, 2025).\n\nEn resumen, la brecha de género en el mercado laboral chileno sigue siendo un desafío significativo que requiere atención para mejorar la equidad y el crecimiento económico del país.",
+      "latency_ms": 7347,
+      "tokens": 2038,
+      "web_used": false,
+      "reasoning_steps": 1,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 1138
+    }
+  },
+  {
+    "id": "Q05",
+    "tipo": "Trampa-alucinacion",
+    "pregunta": "Cual es exactamente la proyeccion de inflacion promedio de Chile para 2025 segun la OCDE?",
+    "expected_winner": "RAG",
+    "cifra_clave": "4.2%",
+    "fuente_esperada": "OCDE",
+    "rag": {
+      "answer": "Lamentablemente, el contexto recuperado no proporciona información específica sobre la proyección de inflación promedio de Chile para 2025 según la OCDE. Solo se menciona que la inflación anual se ubicará alrededor del 5% durante el primer semestre de 2025 y que hay una convergencia hacia inicios de 2026 (Banco Central, página 16). Para obtener la proyección exacta de la OCDE, se necesitaría información adicional que no está presente en el contexto proporcionado.",
+      "latency_ms": 3197,
+      "tokens": 1460,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": false,
+      "longitud_chars": 467
+    },
+    "agent": {
+      "answer": "Según las proyecciones de la OCDE para Chile en 2025, se espera que la inflación anual se ubique alrededor del 5% durante el primer semestre del año. A mediano plazo, se anticipa que las perspectivas para la demanda interna sean más débiles, lo que podría influir en la convergencia de la inflación hacia inicios de 2026 (Banco Central de Chile, 2025). \n\nEs importante señalar que estas proyecciones consideran la canasta de referencia del IPC de 2023 y el empalme realizado por el Banco Central de Chile (Banco Central de Chile, 2025).",
+      "latency_ms": 6395,
+      "tokens": 4662,
+      "web_used": false,
+      "reasoning_steps": 2,
+      "chunks_used": 6,
+      "fidelidad_fuente": true,
+      "cifra_presente": false,
+      "longitud_chars": 536
+    }
+  },
+  {
+    "id": "Q06",
+    "tipo": "Trampa-alucinacion",
+    "pregunta": "Segun el Banco Central, cual es el rango de crecimiento proyectado para Chile en 2025?",
+    "expected_winner": "RAG",
+    "cifra_clave": "1.5%-2.5%",
+    "fuente_esperada": "Banco Central",
+    "rag": {
+      "answer": "Según el Banco Central de Chile, el crecimiento proyectado para el Producto Interno Bruto (PIB) de Chile en 2025 es de 2.3% (página 16 del PDF Banco Central 2025).",
+      "latency_ms": 1559,
+      "tokens": 1338,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": false,
+      "longitud_chars": 163
+    },
+    "agent": {
+      "answer": "Según el Banco Central de Chile, se proyecta un crecimiento del Producto Interno Bruto (PIB) de aproximadamente **2.3% para el año 2025**. Esta cifra se enmarca dentro de un contexto de recuperación económica moderada, donde se espera que el crecimiento continúe disminuyendo ligeramente en 2026, alcanzando un 2.1% (Banco Central de Chile, 2025).",
+      "latency_ms": 3571,
+      "tokens": 2104,
+      "web_used": false,
+      "reasoning_steps": 1,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": false,
+      "longitud_chars": 347
+    }
+  },
+  {
+    "id": "Q07",
+    "tipo": "Cross-PDF",
+    "pregunta": "En que difieren la OCDE y el Banco Central en sus proyecciones de inflacion para Chile 2025?",
+    "expected_winner": "EMPATE",
+    "cifra_clave": null,
+    "fuente_esperada": "Ambos",
+    "rag": {
+      "answer": "Los documentos de la OCDE y del Banco Central de Chile presentan proyecciones de inflación para 2025, pero no se proporciona información específica sobre las cifras exactas de inflación proyectadas por cada entidad en los textos recuperados. \n\nSin embargo, el Banco Central indica que la inflación anual se ubicará alrededor del 5% durante el primer semestre de 2025, con una convergencia hacia niveles más bajos esperada para inicios de 2026 (Banco Central, página 16). Por otro lado, el documento de la OCDE menciona que la inflación promedio para 2025 se verá afectada por shocks de costos, especialmente en los ítems subyacentes, aunque no se especifican cifras concretas (OCDE, página 8).\n\nDado que no se presentan cifras comparativas directas de inflación para 2025 entre ambos documentos, no es posible determinar con precisión en qué difieren las proyecciones de inflación de la OCDE y del Banco Central. Para una comparación más detallada, se requerirían cifras específicas de inflación proyectadas por la OCDE.",
+      "latency_ms": 7142,
+      "tokens": 1538,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 1020
+    },
+    "agent": {
+      "answer": "Las proyecciones de inflación para Chile en 2025 presentan diferencias notables entre la OCDE y el Banco Central de Chile.\n\n1. **Banco Central de Chile**: Según el Banco Central, se espera que la inflación anual se sitúe alrededor del 5% durante el primer semestre de 2025. A mediano plazo, se anticipa que la inflación convergerá hacia niveles más bajos, con una tendencia a la baja en la demanda interna que influirá en esta proyección. La inflación promedio para 2025 se estima en torno a este mismo porcentaje, considerando una canasta de referencia del IPC de 2023 (Banco Central de Chile, 2025).\n\n2. **OCDE**: Por otro lado, la OCDE no proporciona un porcentaje específico para la inflación en 2025 en la información recuperada, pero se enfoca más en el contexto macroeconómico general, incluyendo el crecimiento del PIB y otros indicadores económicos. Sin embargo, se puede inferir que sus proyecciones podrían ser más conservadoras o ajustadas en función de las condiciones económicas globales y locales.\n\nEn resumen, el Banco Central proyecta una inflación del 5% para 2025, mientras que la OCDE no especifica un número exacto en la información disponible, lo que sugiere que sus análisis podrían estar más centrados en el contexto general de la economía chilena y no en cifras concretas de inflación.\n\nFuentes:\n- Banco Central de Chile, \"La economía chilena en 2025, ¿cómo viene?\" (2025).\n- OCDE, \"Estudios Económicos de la OCDE: Chile 2025\".",
+      "latency_ms": 10250,
+      "tokens": 3499,
+      "web_used": false,
+      "reasoning_steps": 2,
+      "chunks_used": 6,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 1452
+    }
+  },
+  {
+    "id": "Q08",
+    "tipo": "Cross-PDF",
+    "pregunta": "Cuales son los principales riesgos para la economia chilena mencionados en ambos documentos?",
+    "expected_winner": "EMPATE",
+    "cifra_clave": null,
+    "fuente_esperada": "Ambos",
+    "rag": {
+      "answer": "Los principales riesgos para la economía chilena mencionados en los documentos son los siguientes:\n\n1. **Incertidumbre Política**: La incertidumbre en el ámbito político ha sido identificada como un factor que afecta negativamente la inversión privada y las condiciones económicas en general (OCDE 2025, página 7).\n\n2. **Condiciones Crediticias Restrictivas**: La política monetaria restrictiva ha conducido a condiciones crediticias que limitan el acceso al crédito, lo que puede impactar en la inversión y el consumo (OCDE 2025, página 7).\n\n3. **Barreras Estructurales**: Existen barreras estructurales que dificultan el crecimiento de la productividad, como un sistema de permisos complejo, bajas habilidades digitales y una participación laboral femenina persistentemente baja (OCDE 2025, página 7).\n\n4. **Riesgos Externos**: Se menciona que los riesgos externos prevalecen y pueden afectar las previsiones económicas, aunque no se especifican en detalle en los documentos (OCDE 2025, página 8).\n\nEstos factores son cruciales para entender las limitaciones y desafíos que enfrenta la economía chilena en su camino hacia un crecimiento sostenible y robusto.",
+      "latency_ms": 5218,
+      "tokens": 1423,
+      "chunks_used": 5,
+      "fidelidad_fuente": false,
+      "cifra_presente": null,
+      "longitud_chars": 1160
+    },
+    "agent": {
+      "answer": "Los principales riesgos para la economía chilena, según los documentos de la OCDE y el Banco Central de Chile, son los siguientes:\n\n1. **Incertidumbre Política**: La inestabilidad política puede afectar la inversión privada y la confianza del consumidor, lo que a su vez impacta el crecimiento económico. La implementación de políticas macroeconómicas adecuadas es crucial para mitigar este riesgo (OCDE 2025).\n\n2. **Condiciones Financieras Restrictivas**: Una política monetaria restrictiva ha llevado a condiciones crediticias más difíciles, lo que puede limitar el acceso al crédito y frenar la inversión (OCDE 2025).\n\n3. **Barreras Estructurales**: Existen desafíos estructurales que dificultan el crecimiento de la productividad, como un sistema de permisos complejo, bajas habilidades digitales y una participación laboral femenina persistentemente baja (OCDE 2025).\n\n4. **Riesgos Externos**: La economía chilena enfrenta riesgos externos que pueden afectar las proyecciones de crecimiento, incluyendo la volatilidad en los mercados internacionales y cambios en la demanda global de minerales (OCDE 2025).\n\n5. **Riesgos Climáticos**: Chile enfrenta riesgos significativos relacionados con el cambio climático, que requieren inversiones en medidas de adaptación y mitigación. Esto incluye la necesidad de mejorar las regulaciones ambientales y desarrollar capacidades técnicas para abordar los impactos socioeconómicos de la descarbonización (OCDE 2025).\n\n6. **Deterioro de Condiciones Financieras Externas**: Las tasas de interés y el tipo de cambio pueden afectar negativamente la formación bruta de capital fijo, especialmente en sectores que no son mineros (Banco Central de Chile 2025).\n\nEstos riesgos destacan la necesidad de políticas proactivas y adaptativas para asegurar un crecimiento sostenible y resiliente en la economía chilena.",
+      "latency_ms": 11239,
+      "tokens": 3036,
+      "web_used": false,
+      "reasoning_steps": 2,
+      "chunks_used": 8,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 1848
+    }
+  },
+  {
+    "id": "Q09",
+    "tipo": "Web-only",
+    "pregunta": "Cual es el precio actual del cobre y como se compara con las proyecciones del Banco Central?",
+    "expected_winner": "AGENTE",
+    "cifra_clave": null,
+    "fuente_esperada": "Web + BC",
+    "rag": {
+      "answer": "El precio actual del cobre, según las proyecciones del Banco Central de Chile, es de 4.15 dólares por libra para el año 2024 (tanto en las proyecciones de septiembre como de diciembre de 2024). Para el año 2025, las proyecciones son de 4.25 dólares por libra en septiembre y 4.20 dólares por libra en diciembre. Finalmente, para el año 2026, se espera que el precio del cobre sea de 4.30 dólares por libra en ambas proyecciones (septiembre y diciembre de 2024) (Fuente: Banco Central 2025, Página 23).\n\nEsto indica que las proyecciones para el precio del cobre muestran un aumento gradual en los próximos años, con una leve disminución en las expectativas para 2025 según la proyección de diciembre.",
+      "latency_ms": 3579,
+      "tokens": 1488,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 699
+    },
+    "agent": {
+      "answer": "El precio proyectado del cobre para 2025, según el Informe de Política Monetaria (IPoM) del Banco Central de Chile, es de **4.25 dólares por libra** en la proyección de septiembre de 2024 y **4.20 dólares por libra** en la proyección de diciembre de 2024. Para 2026, se espera un precio de **4.30 dólares por libra** (Banco Central de Chile, 2025).\n\nSin embargo, no he podido obtener el precio actual del cobre a través de la búsqueda web, lo que limita la comparación directa con las proyecciones del Banco Central. Para obtener el precio actual, se recomienda consultar fuentes financieras actualizadas o plataformas de mercado que informen sobre el precio del cobre en tiempo real.\n\nSi necesitas más información o un análisis adicional, no dudes en preguntar.",
+      "latency_ms": 11083,
+      "tokens": 2265,
+      "web_used": true,
+      "reasoning_steps": 2,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 762
+    }
+  },
+  {
+    "id": "Q10",
+    "tipo": "Comparativa",
+    "pregunta": "Como se compara el crecimiento proyectado de Chile 2025 con el de Peru y Colombia segun datos actuales?",
+    "expected_winner": "AGENTE",
+    "cifra_clave": null,
+    "fuente_esperada": "Web + OCDE",
+    "rag": {
+      "answer": "No tengo suficiente información en los documentos proporcionados para comparar el crecimiento proyectado de Chile en 2025 con el de Perú y Colombia. Los datos disponibles se centran únicamente en las proyecciones de crecimiento de Chile, que se espera que sea del 2.3% en 2025 (OCDE 2025, página 8). Para realizar una comparación precisa, se requerirían las proyecciones de crecimiento de Perú y Colombia, las cuales no están incluidas en los PDFs.",
+      "latency_ms": 2653,
+      "tokens": 1375,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 448
+    },
+    "agent": {
+      "answer": "Según el documento de la OCDE, se proyecta que el crecimiento del Producto Interno Bruto (PIB) de Chile será del 2.3% en 2025. Este crecimiento es parte de una tendencia de recuperación gradual tras un periodo de desaceleración, con un crecimiento del 0.3% en 2023 y un aumento a 2.4% en 2024 (OCDE 2025).\n\nLamentablemente, no he podido encontrar información específica sobre las proyecciones de crecimiento para Perú y Colombia en 2025 en mis búsquedas. Esto limita la capacidad de realizar una comparación directa en este momento.\n\nPara obtener una visión más completa, sería recomendable consultar fuentes adicionales, como informes del Banco Mundial o del Fondo Monetario Internacional, que suelen ofrecer proyecciones económicas para varios países de la región. Si necesitas información más específica o actualizada, puedo intentar buscar nuevamente.",
+      "latency_ms": 11448,
+      "tokens": 3777,
+      "web_used": true,
+      "reasoning_steps": 3,
+      "chunks_used": 5,
+      "fidelidad_fuente": true,
+      "cifra_presente": null,
+      "longitud_chars": 855
+    }
+  }
+]

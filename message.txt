@@ -1,0 +1,23 @@
+1. La interpretación de "Agentic Semantic Search" puede estar errada
+El desafío pide comparar RAG clásico vs Agentic Semantic Search. Lo que el código compara es RAG clásico vs RAG con un tool de búsqueda web mockeado. Eso no es lo mismo, y es la pieza que más pesa en la evaluación.
+"Semantic Search" en la jerga estándar significa búsqueda por embeddings (significado), no léxica. "Agentic" significa que el agente toma decisiones: reformula la query, decide qué fuente consultar, hace múltiples búsquedas iterativas, evalúa si la respuesta es suficiente, etc. Lo que hay actualmente es TF-IDF (léxico, no semántico) + un tool call binario (sí/no a buscar web). La diferencia entre las dos técnicas queda muy diluida.
+Esto hay que clarificarlo el lunes a primera hora con quien entregó el desafío o asumir la interpretación más estándar. Mi recomendación: que el postulante mande un mensaje breve pidiendo clarificación ("para asegurar que entendí bien, ¿se refieren a búsqueda por embeddings + agente que orquesta queries, o a otra cosa?"). Es señal de criterio, no de duda.
+2. La "búsqueda web" es un mock
+Mirando app.py: cuando el agente decide usar el tool, se inyecta el string "En un entorno de producción, aquí se inyectarían resultados reales de internet". No hay búsqueda real. Esto rompe el criterio "ready and run" porque el agente realmente no agentúa nada — solo usa el conocimiento general del LLM. Hay que conectarlo a algo real (Tavily, Brave Search, SerpAPI, o el web search nativo del Responses API de OpenAI que ya está disponible y es gratis hasta cierto volumen).
+3. El "gotcha del PDF" no está resuelto
+Los PDFs — sobre todo el del Banco Central — son slides con gráficos. El texto extraíble es solo títulos del tipo "La inflación ha sido algo mayor que lo previsto". Las cifras concretas (TPM = 5%, proyección PIB 2025 = 2.3%, etc.) están dentro de los gráficos como imagen. El desafío lo dice literalmente: "hay un gotcha implícito — están en PDF" y agrega "si quieres comparar con Gemini u otro para visión, adelante" (ese paréntesis es una pista muy fuerte).
+Si la pregunta es "¿cuál es la proyección de inflación promedio según OCDE?", el RAG actual no la responderá bien porque ese 4.2% está en una tabla-imagen del PDF OCDE, no en el texto. El postulante tiene que decidir entre tres caminos:
+OpciónEsfuerzoCalidadSolo extracción de texto (como está hoy)BajoPobre — pierde casi todos los datos numéricosOCR sobre las imágenes del PDFMedioMejor pero ruidoso con tablas y gráficosMultimodal: pasar páginas como imagen a un LLM con visión (gpt-4o o Gemini) para descripción/extracción estructuradaMedio-altoCaptura tablas, gráficos y contexto visual
+La tercera opción es la que el desafío está sugiriendo entre líneas. Y demuestra "comprensión del dominio".
+4. TF-IDF es débil para este caso
+Para un challenge cuyo título incluye "Semantic Search", entregar TF-IDF (léxico, no semántico) es una contradicción. Los embeddings de OpenAI (text-embedding-3-small) cuestan centavos para 117 chunks y son una línea de código distinta. Esto cae en el problema 1 — si la interpretación es la estándar, esto es obligatorio en al menos una de las dos técnicas.
+5. Los hallazgos no son medibles
+findings.md tiene observaciones generales pero no métricas. El desafío valora explícitamente la medición. Faltan cosas como:
+
+Tabla con las mismas 10 preguntas resueltas por ambas técnicas, lado a lado, con un juicio de cuál fue mejor y por qué
+Tasa de alucinación (¿cuántas veces inventa cifras?)
+Fidelidad a la fuente (¿cita correctamente?)
+Casos de prueba diseñados para que cada técnica gane: preguntas solo respondibles desde los PDFs, preguntas solo respondibles con info externa, preguntas comparativas
+
+6. El "C4" del README no es C4
+Son boxes en ASCII. C4 real son cuatro niveles bien etiquetados (Contexto / Contenedores / Componentes / Código), idealmente dibujados con Structurizr, Mermaid C4Context, o draw.io. El SVG que tienes adjunto tampoco es C4 — es un diagrama de flujo. Esto se arregla en una hora con Mermaid.
